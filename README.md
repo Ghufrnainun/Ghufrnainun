@@ -30,10 +30,10 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>Otewe! — Coming soon</h3>
+<h3><a href="https://otewe.online">Otewe!</a></h3>
 <p>A browser-based motorcycle courier game set in Semarang, Indonesia. Built with a team of four, bringing local streets, delivery missions, and free-roam exploration to the web.</p>
 <p><strong>TypeScript · 3D web game</strong></p>
-<p><em>In development · Public launch coming soon</em></p>
+<a href="https://otewe.online"><strong>Play now</strong></a> · <em>Live</em>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Ghufrnainun/tempe-mail">TempeMail</a></h3>
